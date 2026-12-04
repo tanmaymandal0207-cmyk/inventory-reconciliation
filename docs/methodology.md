@@ -1,5 +1,7 @@
 # Methodology
 
+[← Back to README](../README.md)
+
 How eleven years of delivery challans and stock ledgers were turned into one audited, part-level reconciliation.
 
 ## Sources, per year

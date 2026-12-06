@@ -125,7 +125,7 @@ Findings by status: **66 Info · 44 Open · 6 Closed**. All 116 findings: [audit
 | 2019 | [`Recon-19.xlsx`](workbooks/Recon-19.xlsx) | [notes](docs/years/2019.md) |
 | 2009–2019 | [`Master.xlsx`](workbooks/Master.xlsx) | [audit findings](docs/audit-findings.md) |
 
-Details: [methodology](docs/methodology.md) · [data dictionary](docs/data-dictionary.md)
+Details: [methodology](docs/methodology.md) · [data dictionary](docs/data-dictionary.md) · [glossary](docs/glossary.md)
 
 ## Data privacy
 
@@ -135,7 +135,7 @@ These are real operational records, anonymised before publication: party names, 
 
 ```text
 workbooks/     Recon-09.xlsx … Recon-19.xlsx (Recon-13 pending), Master.xlsx
-docs/          methodology, data dictionary, anonymisation, per-year notes, audit findings
+docs/          methodology, data dictionary, glossary, anonymisation, per-year notes, audit findings
 docs/images/   README screenshots
 ```
 

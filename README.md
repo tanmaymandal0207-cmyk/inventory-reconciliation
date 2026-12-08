@@ -108,6 +108,8 @@ Recon rows are counted per year, so a part that moved in several years appears o
 
 Findings by status: **66 Info · 44 Open · 6 Closed**. All 116 findings: [audit findings](docs/audit-findings.md).
 
+Challan volume by year (challans, lines, distinct parts, quantity, cancellations): [year pages index](docs/years/README.md).
+
 ## Workbooks
 
 | Year | Workbook | Notes |

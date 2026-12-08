@@ -12,6 +12,7 @@
 - README: back-to-top link above the author footer (23 Nov 2026).
 - docs: back-to-README link at the top of the anonymisation, audit-findings and data-dictionary pages (24 Nov 2026) and of every yearly page in `docs/years/` (30 Nov 2026).
 - docs: [glossary](docs/glossary.md) of challan, reconciliation and audit terms, linked from the README (6 Dec 2026).
+- docs: [year pages index](docs/years/README.md) comparing challan volume across 2009–2019 (taken from each year page), linked from the README's Results (8 Dec 2026).
 
 ## v1.0 — 11 Oct 2026
 
